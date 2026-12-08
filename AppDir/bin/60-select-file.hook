@@ -2,7 +2,7 @@
 
 if [ -z "${1:-}" ]; then
 	_fn="$(zenity --text 'Select file to open' --file-selection \
-		--file-filter='Images (jpg, png, svg, gif) | *.jpg *.JPG *.png *.PNG *svg *.SVG *.gif *.GIF'
+		--file-filter='Images (jpg, png, svg, gif) | *.jpg *.JPG *.png *.PNG *.svg *.SVG *.gif *.GIF'
 	)" || return $?
 	if [ -n "$_fn" ]; then
 		set -- --filename "$_fn"
